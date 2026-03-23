@@ -1,0 +1,61 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Project runtime folders (按需保留)
+# 如果这些目录里是运行产生的临时内容，建议忽略
+temp/
+output/
+reports ¥/
+
+# 如果 inbox/data 里会放真实输入视频，通常不要提交
+data/
+inbox/
+*.mp4
+*.mov
+*.m4v
+*.mkv
+
+# 如果你想保留目录结构但不提交里面内容，可以以后改成更细粒度规则
+
+苹果launchd维护手册.md
